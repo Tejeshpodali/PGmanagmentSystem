@@ -1,0 +1,6 @@
+{
+  "name": "StayEase",
+  "description": "Smart PG Management System - Digitize, Automate, and Simplify PG Operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

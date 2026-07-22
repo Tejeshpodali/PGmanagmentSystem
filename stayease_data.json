@@ -1,0 +1,176 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "StayEase Admin",
+      "email": "admin@stayease.com",
+      "role": "ADMIN",
+      "phone": "+91 9876543210",
+      "profileImageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "createdAt": "2026-07-22T04:52:41.779Z",
+      "updatedAt": "2026-07-22T04:52:41.781Z"
+    },
+    {
+      "id": 2,
+      "name": "Rohan Sharma",
+      "email": "rohan@stayease.com",
+      "role": "CUSTOMER",
+      "phone": "+91 9988776655",
+      "profileImageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "createdAt": "2026-07-22T04:52:41.781Z",
+      "updatedAt": "2026-07-22T04:52:41.781Z"
+    },
+    {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "email": "ananya@stayease.com",
+      "role": "CUSTOMER",
+      "phone": "+91 8877665544",
+      "profileImageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "createdAt": "2026-07-22T04:52:41.781Z",
+      "updatedAt": "2026-07-22T04:52:41.781Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "userId": 2,
+      "address": "123, Block-A, Sector 62, Noida, UP",
+      "emergencyContact": "Sunita Sharma (Mother) - +91 9988776600",
+      "idProofUrl": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?w=400",
+      "status": "ACTIVE"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "address": "Apt 405, Prestige Shantiniketan, Bengaluru, KA",
+      "emergencyContact": "Gopal Iyer (Father) - +91 8877665500",
+      "idProofUrl": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?w=400",
+      "status": "ACTIVE"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "roomNumber": "101",
+      "floor": 1,
+      "sharingType": "SINGLE",
+      "baseRent": 12000,
+      "totalBeds": 1,
+      "availableBeds": 0,
+      "status": "FULL"
+    },
+    {
+      "id": 2,
+      "roomNumber": "102",
+      "floor": 1,
+      "sharingType": "DOUBLE",
+      "baseRent": 8500,
+      "totalBeds": 2,
+      "availableBeds": 1,
+      "status": "AVAILABLE"
+    },
+    {
+      "id": 3,
+      "roomNumber": "201",
+      "floor": 2,
+      "sharingType": "TRIPLE",
+      "baseRent": 6500,
+      "totalBeds": 3,
+      "availableBeds": 3,
+      "status": "AVAILABLE"
+    },
+    {
+      "id": 4,
+      "roomNumber": "202",
+      "floor": 2,
+      "sharingType": "SINGLE",
+      "baseRent": 13000,
+      "totalBeds": 1,
+      "availableBeds": 1,
+      "status": "AVAILABLE"
+    }
+  ],
+  "allocations": [
+    {
+      "id": 1,
+      "customerId": 1,
+      "roomId": 1,
+      "checkInDate": "2026-01-10",
+      "checkOutDate": null,
+      "status": "ACTIVE",
+      "assignedBedNumber": 1
+    },
+    {
+      "id": 2,
+      "customerId": 2,
+      "roomId": 2,
+      "checkInDate": "2026-02-15",
+      "checkOutDate": null,
+      "status": "ACTIVE",
+      "assignedBedNumber": 1
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "customerId": 1,
+      "allocationId": 1,
+      "amount": 12000,
+      "month": "July",
+      "year": 2026,
+      "paymentDate": "2026-07-05T10:30:00.000Z",
+      "status": "PAID",
+      "receiptImageUrl": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?w=400"
+    },
+    {
+      "id": 2,
+      "customerId": 2,
+      "allocationId": 2,
+      "amount": 8500,
+      "month": "July",
+      "year": 2026,
+      "paymentDate": null,
+      "status": "PENDING",
+      "receiptImageUrl": ""
+    },
+    {
+      "id": 3,
+      "customerId": 1,
+      "allocationId": 1,
+      "amount": 12000,
+      "month": "June",
+      "year": 2026,
+      "paymentDate": "2026-06-03T11:45:00.000Z",
+      "status": "PAID",
+      "receiptImageUrl": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?w=400"
+    }
+  ],
+  "complaints": [
+    {
+      "id": 1,
+      "customerId": 1,
+      "title": "WiFi not working in Room 101",
+      "description": "The connection keeps dropping every 5 minutes. Please restart the router or replace the cable.",
+      "category": "WIFI",
+      "status": "PENDING",
+      "raisedDate": "2026-07-15T14:20:00.000Z",
+      "resolvedDate": null
+    },
+    {
+      "id": 2,
+      "customerId": 2,
+      "title": "Leaking tap in bathroom",
+      "description": "The bathroom tap is constantly dripping, causing water wastage.",
+      "category": "PLUMBING",
+      "status": "RESOLVED",
+      "raisedDate": "2026-07-10T09:15:00.000Z",
+      "resolvedDate": "2026-07-12T11:00:00.000Z"
+    }
+  ],
+  "passwords": {
+    "admin@stayease.com": "admin123",
+    "rohan@stayease.com": "rohan123",
+    "ananya@stayease.com": "ananya123"
+  }
+}
