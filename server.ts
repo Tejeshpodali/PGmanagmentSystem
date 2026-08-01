@@ -643,9 +643,7 @@ async function startServer() {
     });
   });
 
-  // ==========================================
-  // ALLOCATIONS (Admin)
-  // ==========================================
+
   app.get("/api/allocations", (req, res) => {
     const list = db.allocations.map((a: any) => {
       const customer = db.customers.find((c: any) => c.id === a.customerId);
@@ -686,7 +684,6 @@ async function startServer() {
     // Assign bed number
     const assignedBedNumber = room.totalBeds - room.availableBeds + 1;
 
-    // Update room availability
     room.availableBeds -= 1;
     if (room.availableBeds === 0) {
       room.status = "FULL";
@@ -704,7 +701,7 @@ async function startServer() {
 
     db.allocations.push(newAllocation);
 
-    // Auto-generate a pending payment for the current month
+    
     const currentMonth = "July";
     const currentYear = 2026;
     const paymentExists = db.payments.some((p: any) => p.customerId === customer.id && p.month === currentMonth && p.year === currentYear);

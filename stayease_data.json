@@ -29,6 +29,26 @@
       "profileImageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
       "createdAt": "2026-07-22T04:52:41.781Z",
       "updatedAt": "2026-07-22T04:52:41.781Z"
+    },
+    {
+      "id": 4,
+      "name": "tejesh",
+      "email": "tejeshpodali269@gmail.com",
+      "role": "CUSTOMER",
+      "phone": "7780234468",
+      "profileImageUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "createdAt": "2026-07-22T06:25:27.757Z",
+      "updatedAt": "2026-07-22T06:25:27.757Z"
+    },
+    {
+      "id": 5,
+      "name": "123",
+      "email": "admin@stayease.c",
+      "role": "CUSTOMER",
+      "phone": "",
+      "profileImageUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "createdAt": "2026-07-22T09:00:13.444Z",
+      "updatedAt": "2026-07-22T09:00:13.444Z"
     }
   ],
   "customers": [
@@ -45,6 +65,22 @@
       "userId": 3,
       "address": "Apt 405, Prestige Shantiniketan, Bengaluru, KA",
       "emergencyContact": "Gopal Iyer (Father) - +91 8877665500",
+      "idProofUrl": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?w=400",
+      "status": "ACTIVE"
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "address": "vellore",
+      "emergencyContact": "7780234468",
+      "idProofUrl": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?w=400",
+      "status": "ACTIVE"
+    },
+    {
+      "id": 4,
+      "userId": 5,
+      "address": "",
+      "emergencyContact": "",
       "idProofUrl": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?w=400",
       "status": "ACTIVE"
     }
@@ -67,8 +103,8 @@
       "sharingType": "DOUBLE",
       "baseRent": 8500,
       "totalBeds": 2,
-      "availableBeds": 1,
-      "status": "AVAILABLE"
+      "availableBeds": 0,
+      "status": "FULL"
     },
     {
       "id": 3,
@@ -87,8 +123,8 @@
       "sharingType": "SINGLE",
       "baseRent": 13000,
       "totalBeds": 1,
-      "availableBeds": 1,
-      "status": "AVAILABLE"
+      "availableBeds": 0,
+      "status": "FULL"
     }
   ],
   "allocations": [
@@ -109,6 +145,24 @@
       "checkOutDate": null,
       "status": "ACTIVE",
       "assignedBedNumber": 1
+    },
+    {
+      "id": 3,
+      "customerId": 3,
+      "roomId": 4,
+      "checkInDate": "2026-07-22",
+      "checkOutDate": null,
+      "status": "ACTIVE",
+      "assignedBedNumber": 1
+    },
+    {
+      "id": 4,
+      "customerId": 4,
+      "roomId": 2,
+      "checkInDate": "2026-07-22",
+      "checkOutDate": null,
+      "status": "ACTIVE",
+      "assignedBedNumber": 2
     }
   ],
   "payments": [
@@ -144,6 +198,28 @@
       "paymentDate": "2026-06-03T11:45:00.000Z",
       "status": "PAID",
       "receiptImageUrl": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?w=400"
+    },
+    {
+      "id": 4,
+      "customerId": 3,
+      "allocationId": 3,
+      "amount": 13000,
+      "month": "July",
+      "year": 2026,
+      "paymentDate": null,
+      "status": "PENDING",
+      "receiptImageUrl": ""
+    },
+    {
+      "id": 5,
+      "customerId": 4,
+      "allocationId": 4,
+      "amount": 8500,
+      "month": "July",
+      "year": 2026,
+      "paymentDate": null,
+      "status": "PENDING",
+      "receiptImageUrl": ""
     }
   ],
   "complaints": [
@@ -166,11 +242,33 @@
       "status": "RESOLVED",
       "raisedDate": "2026-07-10T09:15:00.000Z",
       "resolvedDate": "2026-07-12T11:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "customerId": 1,
+      "title": "not have power",
+      "description": "n",
+      "category": "ELECTRICAL",
+      "status": "PENDING",
+      "raisedDate": "2026-07-22T06:20:14.736Z",
+      "resolvedDate": null
+    },
+    {
+      "id": 4,
+      "customerId": 1,
+      "title": "vg",
+      "description": "gy",
+      "category": "ELECTRICAL",
+      "status": "PENDING",
+      "raisedDate": "2026-07-22T08:58:39.610Z",
+      "resolvedDate": null
     }
   ],
   "passwords": {
     "admin@stayease.com": "admin123",
     "rohan@stayease.com": "rohan123",
-    "ananya@stayease.com": "ananya123"
+    "ananya@stayease.com": "ananya123",
+    "tejeshpodali269@gmail.com": "Reset1998@",
+    "admin@stayease.c": "admin123"
   }
 }
